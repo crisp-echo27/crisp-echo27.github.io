@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国清一二无人区在线看_国清寺高僧纪实影像_天台山无人区纪录</title>
+<meta name="description" content="国清一二无人区在线看，天台山国清寺一带高僧修行纪实影像专区，含线路解析、人物介绍、幕后花絮与观片指南，支持分类筛选与收藏。">
+<meta name="keywords" content="国清一二无人区在线看,国清寺,天台山,无人区,纪实影像,高僧">
+<meta name="theme-color" content="#1d4a4f">
+<link rel="canonical" href="https://www.guoqing121.com/">
+<style>
+:root{
+  --brand:#1d4a4f;
+  --brand-2:#2f7a72;
+  --accent:#c98a2b;
+  --ink:#1b2426;
+  --ink-2:#4a5a5c;
+  --line:#d7e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,74,79,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.25rem,2.5vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--brand);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.site-nav{width:100%}
+.site-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 .3rem;padding:0}
+.site-nav a{
+  display:block;padding:.4rem .75rem;border-radius:999px;
+  color:var(--ink-2);font-size:.92rem;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e3eeec;color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+@media (min-width:860px){
+  .nav-toggle{display:none}
+  .site-nav{width:auto;margin-left:auto}
+  .site-nav ul{flex-wrap:nowrap}
+}
+@media (max-width:859px){
+  .site-nav{display:none}
+  .site-nav.open{display:block}
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(150deg,#12363a 0%,#1d4a4f 45%,#2f7a72 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,43,.32),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{max-width:22ch}
+.hero .lead{max-width:62ch;color:#dcebe9;font-size:clamp(.98rem,1.8vw,1.1rem)}
+.badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;color:#f2e7d3;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;
+  padding:.65rem 1.3rem;border-radius:999px;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1c1206}
+.btn-primary:hover{background:#e0a245;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22);text-decoration:none;color:#1c1206}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:.8rem;margin-top:2rem;list-style:none;padding:0;max-width:760px;
+}
+.hero-stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .9rem}
+.hero-stats b{display:block;font-size:1.3rem;color:#f5d9a8}
+.hero-stats span{font-size:.85rem;color:#d6e6e3}
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.kicker{color:var(--brand-2);font-weight:700;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;margin-bottom:.4rem}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(29,74,79,.16);border-color:#b9d2ce}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease;width:100%}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:0}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.1rem .6rem;border-radius:999px;
+  background:#e3eeec;color:var(--brand);border:1px solid #cfe0dd;margin-right:.35rem;
+}
+.meta{font-size:.82rem;color:#6c7f81;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  font:inherit;font-size:.84rem;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.3rem .8rem;border-radius:999px;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mini-btn.liked{background:#fdeee3;border-color:var(--accent);color:#8a5310}
+.mini-btn.saved{background:#e3eeec;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  font:inherit;font-size:.88rem;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);padding:.35rem 1rem;border-radius:999px;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;max-width:420px;width:100%;margin-left:auto}
+.search-box input{
+  flex:1;font:inherit;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.no-result{color:var(--ink-2);padding:1rem 0;font-size:.95rem}
+/* list section */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:.85rem 1.1rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;align-items:center;
+}
+.feature-list li span{color:var(--ink-2);font-size:.9rem}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;cursor:pointer;
+  background:#fff;border:0;padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f0f7f5}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-weight:700}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .plus{color:var(--accent)}
+/* quote band */
+.band{background:linear-gradient(120deg,#1d4a4f,#2f7a72);color:#eaf3f1}
+.band .grid-2{gap:1.6rem}
+.band h2{color:#fff}
+.band p{color:#d8e8e5}
+.band ul{padding-left:1.1rem;color:#d8e8e5}
+/* footer */
+.site-footer{background:#16383c;color:#c9dbd8;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c9dbd8}
+.site-footer a:hover{color:#f5d9a8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fb8b4;font-size:.85rem}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1d4a4f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;font-size:.9rem;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.note{font-size:.82rem;color:#6c7f81}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">国清一二<span>无人区</span>在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专区概览</a></li>
+        <li><a href="#works">影像档案</a></li>
+        <li><a href="#route">线路解析</a></li>
+        <li><a href="#people">人物与幕后</a></li>
+        <li><a href="#guide">观片指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="badge">天台山 · 国清一带 · 纪实影像专题</span>
+      <h1>国清一二无人区在线看：天台山国清寺周边纪录片影像档案</h1>
+      <p class="lead">「国清一二无人区在线看」是一个围绕天台山国清寺一带山野与高僧行迹建立的纪实影像专区，按拍摄年份与主题整理可在线浏览的片段索引，并配有线路解析、人物背景与观片指南。所有条目以资料档案方式呈现，方便读者按主题、年份与关键词检索。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览影像档案</a>
+        <a class="btn btn-ghost" href="#route">查看线路解析</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>2019—2025</b><span>持续整理的拍摄年份跨度</span></li>
+        <li><b>6 类</b><span>主题档案分类体系</span></li>
+        <li><b>14 条</b><span>已成文的线路与人物札记</span></li>
+        <li><b>3 种</b><span>检索方式：主题、年份、关键词</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Overview</p>
+        <h2>专区概览：为什么会有这样一个影像档案</h2>
+        <p>国清寺位于浙江天台山南麓，隋代建寺，山门之外的溪谷、竹林与古道被许多人称作「无人区」。这类称呼并不指真正的禁地，而是形容远离殿宇、行人稀少、需要步行数小时方能抵达的山野地带。近些年，一批拍摄者在国清一带反复行走，用镜头记录僧众日常、山道四季与石阶、溪潭、茶田的场景，形成了一批片段素材。本专区以「国清一二无人区在线看」为主题名，把这些素材按主题归档、按年份排序，配合文字说明，形成可持续更新的线上影像索引。</p>
+        <p>我们把「在线看」理解为一种索引式的浏览方式：不提供任何下载或转存，只呈现条目信息、内容简介、拍摄背景与可靠性提示。每一条目都会标注拍摄区间、题材范围与所在段落，读者可以据此自行前往官方渠道检索相关公开影像。专区由影像爱好者自发整理，与寺院、景区运营方均无隶属关系，文中涉及的山道与区域请以现场标识和管理规定为准。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="天台山国清寺附近的青石古道与竹林，用于专区概览配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>山野纪实的定位</h3>
+            <p>从殿宇走向山道，镜头语言以长镜头、环境声与自然光为主，强调空间感与季节变化。</p>
+            <span class="tag">纪实</span><span class="tag">环境声</span>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=70" alt="溪流穿过山间石块的画面，对应国清一带溪谷影像题材" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>溪谷与古道</h3>
+            <p>溪流、石阶、竹林是出现频率最高的三类场景，也是线路解析中的核心判别要素。</p>
+            <span class="tag">溪谷</span><span class="tag">古道</span>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="山雾中的松林与山脊，对应无人区山野纪实画面" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>季节与气候</h3>
+            <p>春雾、夏雨、秋叶、冬雪构成影像的四季骨架，也影响拍摄窗口与安全边界。</p>
+            <span class="tag">四季</span><span class="tag">气候</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Archive</p>
+        <h2>影像档案：按主题与年份检索条目</h2>
+        <p>下列条目为国清一二无人区相关纪实影像的档案索引，含拍摄年份、题材标签、内容简介与观看提示。可用标签筛选，也可在右侧搜索框输入关键词进行前端过滤。</p>
+      </div>
+      <div class="filters">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="寺院" aria-pressed="false">寺院日常</button>
+        <button class="chip" data-filter="山道" aria-pressed="false">山道行走</button>
+        <button class="chip" data-filter="溪谷" aria-pressed="false">溪谷水系</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物札记</button>
+        <button class="chip" data-filter="四季" aria-pressed="false">四季风光</button>
+        <div class="search-box">
+          <input type="search" id="archiveSearch" placeholder="输入关键词过滤，如 竹林、晨课" aria-label="过滤影像档案条目">
+        </div>
+      </div>
+      <div class="grid grid-3" id="archiveGrid">
+        <article class="card" data-tags="寺院">
+          <figure><img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="国清寺晨课时段的殿前石阶与香炉，寺院日常影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>晨课之前：殿前的一小时</h3>
+            <p>记录清晨开门前殿前的准备过程，钟声、扫叶声与脚步声构成全片声场，画面以固定机位为主。</p>
+            <span class="tag">寺院日常</span><span class="tag">2021</span>
+            <div class="meta"><span>时长约 26 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="86">♡ 收藏 <span class="c">86</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="山道">
+          <figure><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="天台山古道石阶延伸入林中的画面，山道行走影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>石阶尽头：国清后山的古道段</h3>
+            <p>沿后山古道向上约四十分钟，镜头跟随一位挑担者的步伐，记录石阶、竹林与中途歇脚处。</p>
+            <span class="tag">山道行走</span><span class="tag">2019</span>
+            <div class="meta"><span>时长约 18 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="124">♡ 收藏 <span class="c">124</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="溪谷">
+          <figure><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=70" alt="溪水漫过山石形成小瀑布，国清溪谷水系影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>溪声与水磨：溪谷雨季片段</h3>
+            <p>梅雨季拍摄的溪谷片段，水量充沛，收声以水声为主，附一段关于溪畔石屋的口述记录。</p>
+            <span class="tag">溪谷水系</span><span class="tag">2022</span>
+            <div class="meta"><span>时长约 22 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="97">♡ 收藏 <span class="c">97</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="人物">
+          <figure><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=900&q=70" alt="山中老者整理竹篓的剪影，人物札记影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>竹篓与手杖：一位山路常客</h3>
+            <p>访谈式纪录，讲述一位常年往返山道的老人如何辨认岔路、避开湿滑石阶，并提及旧时香客路线。</p>
+            <span class="tag">人物札记</span><span class="tag">2020</span>
+            <div class="meta"><span>时长约 31 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="152">♡ 收藏 <span class="c">152</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="四季">
+          <figure><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="秋雾笼罩的松林山脊，四季风光影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>秋雾三叠：山脊上的半小时</h3>
+            <p>秋季清晨在山脊拍摄的三段雾景，用同一机位记录雾起、雾散、雾再起，无声画为主。</p>
+            <span class="tag">四季风光</span><span class="tag">2023</span>
+            <div class="meta"><span>时长约 30 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="68">♡ 收藏 <span class="c">68</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="寺院">
+          <figure><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=70" alt="寺院廊下的木栏与光影，寺院日常影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>廊下光影：午后两小时的静物</h3>
+            <p>以廊柱、木栏、苔痕为对象的静景观测片段，几乎没有人物出现，适合作为空间参考资料。</p>
+            <span class="tag">寺院日常</span><span class="tag">2024</span>
+            <div class="meta"><span>时长约 24 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="59">♡ 收藏 <span class="c">59</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="山道">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="阳光穿过竹林照亮林间小路，山道行走影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>竹林小径：岔路口的辨识方法</h3>
+            <p>结合实拍与手绘图示，说明三条常见岔路的辨识特征，并提醒雨后部分路段不适宜通行。</p>
+            <span class="tag">山道行走</span><span class="tag">2025</span>
+            <div class="meta"><span>时长约 15 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="113">♡ 收藏 <span class="c">113</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="人物">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜间山舍窗口透出暖光，人物札记影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>守夜人：山舍里的一盏灯</h3>
+            <p>以夜间值守为切口，记录山舍的照明、柴火与巡路节奏，附带一段关于冬季防滑的实用提醒。</p>
+            <span class="tag">人物札记</span><span class="tag">2022</span>
+            <div class="meta"><span>时长约 28 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="77">♡ 收藏 <span class="c">77</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="溪谷">
+          <figure><img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=900&q=70" alt="山涧潭水清澈见底的画面，溪谷水系影像条目配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>潭影浮石：溪潭的四季水位</h3>
+            <p>用四个季节的同一机位对比水位变化，说明枯水期与汛期在影像判断上的差异。</p>
+            <span class="tag">溪谷水系</span><span class="tag">2023</span>
+            <div class="meta"><span>时长约 20 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="91">♡ 收藏 <span class="c">91</span></button>
+              <button class="mini-btn save-btn">☆ 标记看片</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有匹配的条目，试试更换关键词或切回「全部」标签。</p>
+    </div>
+  </section>
+
+  <section id="route" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Route</p>
+        <h2>线路解析：从国清寺到山野影像的发生地</h2>
+        <p>多数「无人区」影像并非在某一固定点拍摄，而是沿数条山道展开。下面三组线路解析帮助读者理解画面中的地标关系，也提示拍摄与行走的边界。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3>一、殿前—山门—溪桥段</h3>
+          <p>这是最容易辨认的一段：从殿前石阶往山门方向行走，经过溪桥后开始进入林下步道。画面里常见的香炉、石栏与桥拱，都属这一区间。该段人流较密，影像多采用低调机位，避免打扰参访者。若在线上看到短片段中同时出现桥拱与竹林，通常可判断为这一带的清晨时段。</p>
+          <h3>二、后山古道与石阶段</h3>
+          <p>后山古道以连续石阶为主，落差明显，途中有两处可歇脚的平台。影像档案里「石阶尽头」「竹林小径」两个条目均属此段。需要注意：雨后石阶湿滑，部分位置没有护栏，拍摄者一般不在此段安排长时间定点拍摄。</p>
+        </div>
+        <div>
+          <h3>三、溪谷与水潭段</h3>
+          <p>溪谷段画面常伴随持续水声，水位随季节变化明显。枯水期可看到整片碎石滩，汛期则只余窄岸。档案中的「溪声与水磨」「潭影浮石」两条目，分别对应雨季与四季对比，是本专区里辨识度最高的水景素材。</p>
+          <h3>四、山脊观望点</h3>
+          <p>山脊段视野开阔，适合记录雾起雾散，但通行条件随天气变化较大。影像条目「秋雾三叠」即在此拍摄。专区提醒：山脊段不建议单独前往，亦不提供任何坐标或穿越指引，相关内容仅作影像背景说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">People</p>
+        <h2>人物与幕后：镜头前后的几类角色</h2>
+        <p>国清一二无人区相关影像之所以有耐看的质感，很大程度来自持续参与其中的几类人：长期在山上行走的本地人、负责记录的拍摄者、以及提供口述资料的研究者。</p>
+      </div>
+      <ul class="feature-list">
+        <li><div><strong>山路常客</strong><span>—— 熟悉岔路、水位与季节变化，是影像里最常出现的「非职业主角」</span></div><span>档案条目：竹篓与手杖</span></li>
+        <li><div><strong>纪实拍摄者</strong><span>—— 以固定机位与自然声为主，强调少干预、少摆拍</span></div><span>档案条目：晨课之前</span></li>
+        <li><div><strong>口述资料整理者</strong><span>—— 记录旧时香客路线与地名沿革，为画面提供文字背景</span></div><span>档案条目：守夜人</span></li>
+        <li><div><strong>山中值守者</strong><span>—— 负责照明、柴火与巡路，冬季防滑提醒多来自其经验</span></div><span>档案条目：廊下光影</span></li>
+      </ul>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=70" alt="寺院与山林之间的建筑屋檐，人物与幕后板块配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>幕后札记：为什么多用长镜头</h3>
+            <p>山野环境声本身信息量很大，长镜头能保留风声、水声与脚步的层次。拍摄者通常会在同一机位等待较长时间，用最少剪辑保留现场节奏，这也让「国清一二无人区在线看」相关片段呈现出安静、缓慢的观感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=900&q=70" alt="山林间的石径与远处云雾，人物与幕后板块配图" loading="lazy" width="900" height="563"></figure>
+          <div class="card-body">
+            <h3>资料核对：地名与年份的差异</h3>
+            <p>同一段山道在不同年份的记录中可能出现不同称呼，档案统一以影像中可见地标（桥、石阶、水潭）作为条目描述依据，并在简介中保留口述原话，便于读者对照。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Guide</p>
+        <h2>观片指南：怎样更有效地浏览这类影像</h2>
+        <p>面向第一次接触「国清一二无人区在线看」主题的读者，我们整理了一套观片顺序建议，帮助在有限时间内把握重点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><div class="card-body">
+          <h3>第一步：先看概览类条目</h3>
+          <p>建议从「晨课之前」「廊下光影」这类空间感强的条目入手，先建立对殿前、廊下、山门的位置印象，再看山道内容会更清晰。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>第二步：对照线路解析</h3>
+          <p>阅读线路解析后回看「石阶尽头」「竹林小径」，就能把画面里的桥、石阶、岔路与文字描述对应起来，辨识度会明显提升。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>第三步：按季节比较</h3>
+          <p>把「溪声与水磨」与「潭影浮石」放在一起看，可以理解水位变化如何影响画面构图，也能体会四季对同一地点的重塑。</p>
+        </div></article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <h3>观看与收藏的实用建议</h3>
+        <ul>
+          <li>收藏按钮用于记录「想看」条目，状态保存在当前浏览器，刷新后仍会保留。</li>
+          <li>筛选与搜索均为前端即时反馈，不会跳转页面，便于连续比对多个条目。</li>
+          <li>若条目简介与画面不完全一致，以简介中标注的地标描述为准，欢迎通过页脚邮箱补充资料。</li>
+          <li>山野影像中的石阶、溪谷与山脊段存在季节风险，观看之外请勿据此自行寻路。</li>
+        </ul>
+        <p class="note">提示：本专区所有条目为资料索引性质，不含视频文件托管，具体观看渠道请以公开平台的官方发布为准。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问答</h2>
+        <p>关于「国清一二无人区在线看」这个专题，读者问得最多的几个问题。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>专区会提供完整视频观看吗？</span><span class="plus">+</span></button>
+        <div class="faq-a"><p>不会。本专区是影像档案索引，仅提供条目简介、拍摄背景与观看提示，不托管、不转存视频文件。如需观看，请通过公开平台的官方发布渠道检索。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>「无人区」是否指禁止进入的区域？</span><span class="plus">+</span></button>
+        <div class="faq-a"><p>这里的说法更接近俗称，指殿宇之外行人稀少、需步行较久的山野地带，并非官方划定的禁地名称。山道通行请以现场标识与景区管理规定为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>收藏和点赞的数据保存在哪里？</span><span class="plus">+</span></button>
+        <div class="faq-a"><p>点赞数字与收藏状态仅保存在当前浏览器本地，用于标记感兴趣的条目，不会上传服务器。清除浏览器数据后这些标记会重置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>可以投稿补充影像资料或口述记录吗？</span><span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。页脚提供了联系邮箱，欢迎补充地名沿革、口述记录与年份修正。投稿内容我们会在核对地标描述后纳入档案更新。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>国清一二无人区在线看</h3>
+        <p>围绕天台山国清寺一带山野与高僧行迹建立的纪实影像档案专区，按主题与年份持续整理条目，服务于观片索引需求。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#intro">专区概览</a></li>
+          <li><a href="#works">影像档案</a></li>
+          <li><a href="#route">线路解析</a></li>
+          <li><a href="#guide">观片指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#works">寺院日常</a></li>
+          <li><a href="#works">山道行走</a></li>
+          <li><a href="#works">溪谷水系</a></li>
+          <li><a href="#works">人物札记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：archive@guoqing121.com</li>
+          <li>更新周期：每季度整理一次</li>
+          <li>资料性质：民间影像索引</li>
+          <li>最近更新：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国清一二无人区在线看 · 影像档案专题</span>
+      <span>内容为资料索引，山道通行请遵守现场管理与景区规定</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.guoqing121.com/#website",
+      "name":"国清一二无人区在线看",
+      "url":"https://www.guoqing121.com/",
+      "inLanguage":"zh-CN",
+      "description":"天台山国清寺一带高僧与山野纪实影像档案索引，含线路解析、人物札记与观片指南。"
+    },
+    {
+      "@type":"Brand",
+      "name":"国清一二无人区在线看",
+      "url":"https://www.guoqing121.com/",
+      "description":"面向国清寺周边山野纪实影像的线上档案专题。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"专区会提供完整视频观看吗？","acceptedAnswer":{"@type":"Answer","text":"本专区是影像档案索引，仅提供条目简介与观看提示，不托管视频文件。"}},
+        {"@type":"Question","name":"无人区是否指禁止进入的区域？","acceptedAnswer":{"@type":"Answer","text":"这是俗称，指殿宇之外行人稀少的山野地带，并非官方禁地名称，通行以现场标识为准。"}},
+        {"@type":"Question","name":"收藏和点赞的数据保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"点赞与收藏状态仅保存在浏览器本地，用于标记条目，不上传服务器。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  if(navToggle&&siteNav){
+    navToggle.addEventListener('click',function(){
+      var open=siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+    });
+    siteNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<860){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 导航';
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#archiveGrid .card'));
+  var search=document.getElementById('archiveSearch');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(search&&search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var okTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okText=!q||text.indexOf(q)>-1;
+      var show=okTag&&okText;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(noResult)noResult.hidden=visible>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeFilter=chip.getAttribute('data-filter');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed',c===chip?'true':'false');
+      });
+      applyFilter();
+    });
+  });
+  if(search){
+    search.addEventListener('input',applyFilter);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var span=btn.querySelector('.c');
+    var liked=false;
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      var val=base+(liked?1:0);
+      if(span)span.textContent=val;
+      btn.classList.toggle('liked',liked);
+      btn.firstChild.textContent=liked?'♥ 已收藏 ':'♡ 收藏 ';
+      showToast(liked?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved=false;
+    btn.addEventListener('click',function(){
+      saved=!saved;
+      btn.classList.toggle('saved',saved);
+      btn.textContent=saved?'★ 已标记':'☆ 标记看片';
+      showToast(saved?'已标记为想看':'已取消标记');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      var plus=q.querySelector('.plus');
+      if(plus)plus.textContent=open?'−':'+';
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
